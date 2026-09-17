@@ -5,21 +5,13 @@ LIC_FILES_CHKSUM = "file://COPYING.LIB;md5=4fbd65380cdd255951079008b364516c"
 
 COMPATIBLE_MACHINE = "(hihope-rzg2h|hihope-rzg2n)"
 
-RENESAS_VSPFILTER_URL ?= "gitsm://github.com/renesas-rcar/gst-plugin-vspfilter.git;branch=RCAR-GEN3e/1.0.4;protocol=https"
+RENESAS_VSPFILTER_URL ?= "git://github.com/renesas-rz/rzg_gstreamer_vspfilter.git;protocol=https;branch=main"
 
-VSPFILTER_CONF:hihope-rzg2n = "gstvspfilter-${MACHINE}_r8a774b1.conf"
-VSPFILTER_CONF:hihope-rzg2h = "gstvspfilter-${MACHINE}_r8a774e1.conf"
+SRC_URI = "${RENESAS_VSPFILTER_URL}"
 
-SRC_URI = " \
-    ${RENESAS_VSPFILTER_URL} \
-    file://${VSPFILTER_CONF} \
-    file://0001-vspfilter-Increase-number-of-buffers.patch \
-"
-
-SRCREV = "5984661366b7b0bdc79fb34b6dfbaaf9dba24623"
+SRCREV = "99c46ab3f9efa5c20ef51e2864a277379008a07e"
 
 S = "${WORKDIR}/git"
-
 
 inherit meson pkgconfig
 
@@ -27,9 +19,14 @@ DEPENDS += "gstreamer1.0 gstreamer1.0-plugins-base pkgconfig"
 
 EXTRA_AUTORECONF:append = " -I ${STAGING_DATADIR}/aclocal"
 
+EXTRA_OEMESON += " \
+    -Dboard=${MACHINE} \
+"
+
 FILES:${PN} = " \
     ${libdir}/gstreamer-1.0/libgstvspfilter.so \
     ${sysconfdir}/gstvspfilter.conf \
+    ${sysconfdir}/profile.d/vspfilter-setting.sh \
 "
 
 FILES:${PN}-dev = "${libdir}/gstreamer-1.0/libgstvspfilter.la"
@@ -40,9 +37,5 @@ FILES:${PN}-dbg = " \
     ${libdir}/gstreamer-1.0/.debug \
     ${prefix}/src \
 "
-
-do_install:append() {
-    install -Dm 644 ${WORKDIR}/${VSPFILTER_CONF} ${D}/etc/gstvspfilter.conf
-}
 
 RDEPENDS:${PN} = "kernel-module-vsp2driver gstreamer1.0 gstreamer1.0-plugins-base"
