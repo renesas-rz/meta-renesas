@@ -17,14 +17,10 @@ includedir = "${RENESAS_DATADIR}/include"
 WS_aarch64 = ""
 WS_virtclass-multilib-lib32 = "32"
 
-ISU_FAMILIES = "rzg2l-family rzv2h-family rzv2n-family rzg3l-family"
-HAS_ISU = "${@bb.utils.contains_any('ISU_FAMILIES', d.getVar('SOC_FAMILY').split(':'), '1', '0', d)}"
-
 do_compile() {
     if [ X${WS} = "X32" ]; then
         export VSPM32="1"
     fi
-    export VSPM_ISU=${HAS_ISU}
     export VSPM_LEGACY_IF="1"
 
     # Build shared library

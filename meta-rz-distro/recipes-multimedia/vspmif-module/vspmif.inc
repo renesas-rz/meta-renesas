@@ -7,7 +7,7 @@ require include/rz-distro-common.inc
 
 VSPMIF_LIB_URL = "git://github.com/renesas-rz/vspmif_lib"
 BRANCH = "main"
-SRCREV = "e50531758a672f7454feb76733343afdfbabe9bc"
+SRCREV = "7aa74b5c9e8a625544159f4ae93e483c66963ddf"
 
 SRC_URI = "${VSPMIF_LIB_URL};branch=${BRANCH};protocol=https"
 
