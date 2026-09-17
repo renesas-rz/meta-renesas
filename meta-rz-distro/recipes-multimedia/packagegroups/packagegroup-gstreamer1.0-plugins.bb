@@ -64,5 +64,4 @@ RDEPENDS:packagegroup-gstreamer1.0-plugins-bad = " \
 
 RDEPENDS:packagegroup-gstreamer1.0-plugins:append:rzg2h-family = " \
     gstreamer1.0-plugin-vspfilter \
-    vspfilter-init \
 "
