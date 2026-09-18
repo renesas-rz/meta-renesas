@@ -26,9 +26,13 @@ RDEPENDS:packagegroup-gstreamer1.0-plugins = " \
     packagegroup-gstreamer1.0-plugins-audio \
     packagegroup-gstreamer1.0-plugins-video \
     packagegroup-gstreamer1.0-plugins-debug \
+    gstreamer1.0 \
     gstreamer1.0-plugins-base \
     gstreamer1.0-plugins-good \
     gstreamer1.0-plugins-bad \
+    ${@bb.utils.contains('LICENSE_FLAGS_ACCEPTED', \
+        'commercial_gstreamer1.0-plugins-ugly', \
+        'gstreamer1.0-plugins-ugly', '', d)} \
     gstreamer1.0-plugin-vspmfilter \
 "
 
@@ -44,7 +48,9 @@ RDEPENDS:packagegroup-gstreamer1.0-plugins-video = " \
     gstreamer1.0-meta-video \
     ${@bb.utils.contains('DISTRO_FEATURES', 'wayland', \
         'gstreamer1.0-plugins-bad-waylandsink', '', d)} \
-    gstreamer1.0-plugins-ugly-asf \
+    ${@bb.utils.contains('LICENSE_FLAGS_ACCEPTED', \
+        'commercial_gstreamer1.0-plugins-ugly', \
+        'gstreamer1.0-plugins-ugly-asf', '', d)} \
     gstreamer1.0-rtsp-server \
 "
 
