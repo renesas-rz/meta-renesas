@@ -11,18 +11,12 @@ S = "${WORKDIR}/git"
 VSPMIF_LIB_DIR = "vspm_if-module/files/vspm_if"
 
 EXTRA_OEMAKE = "ARCH=${TARGET_ARCH}"
+EXTRA_OEMAKE:append = " VSPM_LEGACY_IF=1"
+EXTRA_OEMAKE:append:virtclass-multilib-lib32 = " VSPM32=1"
 
 includedir = "${RENESAS_DATADIR}/include"
 
-WS_aarch64 = ""
-WS_virtclass-multilib-lib32 = "32"
-
 do_compile() {
-    if [ X${WS} = "X32" ]; then
-        export VSPM32="1"
-    fi
-    export VSPM_LEGACY_IF="1"
-
     # Build shared library
     cd ${S}/${VSPMIF_LIB_DIR}/if
     rm -rf ${S}/${VSPMIF_LIB_DIR}/if/libvspm.so*
