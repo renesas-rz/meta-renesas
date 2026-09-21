@@ -124,7 +124,13 @@ files then using bitbake to build the image. Or you can do the steps below:
    ```bash
    $ TEMPLATECONF=$PWD/meta-renesas/meta-rz-distro/conf/templates/<bsp-template>/ source poky/oe-init-build-env build
    ```
-<bsp-template> is the specific template folder for each type of BSP.
+<bsp-template> is the specific template folder for each type of BSP, selected based on the kernel version:
+|     BSP     | KERNEL |  bsp-template    |
+| :---------: | :----: |  :----------:    |
+| VLP v4.0.x  | v6.1   | kernel-6.1-conf  |
+| VLP v5.0.x  | v6.12  | kernel-6.12-conf |
+| BSP Plus    | v6.12  | kernel-6.12-conf |
+
 
 - To build optional features (Docker, Codec, or Graphics), you can use "bitbake-layers add-layer" from within the build directory:
    ```bash
