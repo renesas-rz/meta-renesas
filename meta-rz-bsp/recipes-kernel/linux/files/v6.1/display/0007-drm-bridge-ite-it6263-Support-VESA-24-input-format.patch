@@ -4,6 +4,8 @@ Date: Fri, 13 Feb 2026 16:30:47 +0700
 Subject: [PATCH 7/7] drm/bridge: ite-it6263: Support VESA-24 input format
 
 Signed-off-by: Hiep Pham <hiep.pham.zy@renesas.com>
+
+Upstream-Status: Inappropriate [only apply on kernel version 6.1]
 ---
  drivers/gpu/drm/bridge/ite-it6263.c | 123 +++++++++++++++++++++++++---
  1 file changed, 113 insertions(+), 10 deletions(-)

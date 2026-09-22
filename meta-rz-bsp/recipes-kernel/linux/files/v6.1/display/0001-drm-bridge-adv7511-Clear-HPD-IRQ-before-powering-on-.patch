@@ -17,6 +17,8 @@ Co-developed-by: Biju Das <biju.das.jz@bp.renesas.com>
 Link: https://patchwork.kernel.org/project/linux-renesas-soc/patch/20251219104659.114032-1-biju.das.jz@bp.renesas.com/
 Signed-off-by: Biju Das <biju.das.jz@bp.renesas.com>
 Signed-off-by: Hiep Pham <hiep.pham.zy@renesas.com>
+
+Upstream-Status: Pending
 ---
  drivers/gpu/drm/bridge/adv7511/adv7511.h     |  1 +
  drivers/gpu/drm/bridge/adv7511/adv7511_drv.c | 32 ++++++++++++++++++++

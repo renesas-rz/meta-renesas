@@ -8,6 +8,8 @@ Enable LVDS support for RZ/G3E smarc.
 
 Signed-off-by: Hien Huynh <hien.huynh.px@renesas.com>
 Signed-off-by: Hiep Pham <hiep.pham.zy@renesas.com>
+
+Upstream-Status: Inappropriate [board-specific]
 ---
  arch/arm64/boot/dts/renesas/r9a09g047e57-smarc.dts | 2 +-
  1 file changed, 1 insertion(+), 1 deletion(-)

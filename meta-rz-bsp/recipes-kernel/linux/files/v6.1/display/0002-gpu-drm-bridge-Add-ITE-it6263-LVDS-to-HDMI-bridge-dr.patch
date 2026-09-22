@@ -15,6 +15,8 @@ Add support for ITE it6263 LVDS to HDMI bridge driver.
 Signed-off-by: Biju Das <biju.das.jz@bp.renesas.com>
 Signed-off-by: hienhuynh <hien.huynh.px@renesas.com>
 Signed-off-by: Hiep Pham <hiep.pham.zy@renesas.com>
+
+Upstream-Status: Backport [commit 0497236]
 ---
  drivers/gpu/drm/bridge/Kconfig      |   8 +
  drivers/gpu/drm/bridge/Makefile     |   1 +

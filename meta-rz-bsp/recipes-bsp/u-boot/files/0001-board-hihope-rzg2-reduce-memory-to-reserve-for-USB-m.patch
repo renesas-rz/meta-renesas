@@ -7,6 +7,8 @@ Subject: [PATCH] board: hihope-rzg2: reduce memory to reserve for USB memory
 Reduce memory to reserve for USB memory pool when enable ECC Dual Mode.
 
 Signed-off-by: Hien Huynh <hien.huynh.px@renesas.com>
+
+Upstream-Status: Inappropriate [board-specific workaround]
 ---
  board/hoperun/hihope-rzg2/hihope-rzg2.c | 4 ++--
  1 file changed, 2 insertions(+), 2 deletions(-)

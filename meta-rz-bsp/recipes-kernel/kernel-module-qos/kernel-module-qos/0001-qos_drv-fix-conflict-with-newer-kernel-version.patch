@@ -9,6 +9,8 @@ Fix conflict with newer kernel version:
 - Add missing MODULE_TABLE.
 
 Signed-off-by: Hien Huynh <hien.huynh.px@renesas.com>
+
+Upstream-Status: Inappropriate [out-of-tree QoS driver]
 ---
  qos-module/files/qos/drv/qos_drv.c | 7 ++++---
  1 file changed, 4 insertions(+), 3 deletions(-)

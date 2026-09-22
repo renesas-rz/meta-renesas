@@ -6,6 +6,8 @@ Subject: [PATCH 1/2] usb: add dma-mempool for EHCI and OHCI
 Add dma-mempool for EHCI and OHCI.
 
 Signed-off-by: Hien Huynh <hien.huynh.px@renesas.com>
+
+Upstream-Status: Inappropriate [board-specific workaround]
 ---
  drivers/usb/host/ehci-platform.c | 19 +++++++++++++++++++
  drivers/usb/host/ohci-platform.c | 19 +++++++++++++++++++

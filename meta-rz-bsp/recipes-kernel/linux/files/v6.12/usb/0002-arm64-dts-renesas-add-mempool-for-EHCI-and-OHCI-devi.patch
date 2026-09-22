@@ -8,6 +8,8 @@ Add mempool for EHCI and OHCI device nodes for RZ/G2H.
 
 Signed-off-by: Hien Huynh <hien.huynh.px@renesas.com>
 Signed-off-by: Nghia Vo <nghia.vo.zn@renesas.com>
+
+Upstream-Status: Inappropriate [board-specific workaround]
 ---
  .../boot/dts/renesas/r8a774e1-hihope-rzg2h.dts   | 16 ++++++++++++++++
  1 file changed, 16 insertions(+)

@@ -8,6 +8,8 @@ Enable LVDS and IT6263 LVSD to HDMI bridge configs for RZ/G3E.
 
 Signed-off-by: hienhuynh <hien.huynh.px@renesas.com>
 Signed-off-by: Hiep Pham <hiep.pham.zy@renesas.com>
+
+Upstream-Status: Inappropriate [board-specific]
 ---
  arch/arm64/configs/defconfig | 3 +++
  1 file changed, 3 insertions(+)

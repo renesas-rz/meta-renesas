@@ -6,6 +6,8 @@ Subject: [PATCH 6/7] gpu: drm: bridge: Support S2R ITE it6263
 Adds PM suspend/resume callbacks.
 
 Signed-off-by: Nghia Vo <nghia.vo.zn@renesas.com>
+
+Upstream-Status: Inappropriate [only for RZ platform]
 ---
  drivers/gpu/drm/bridge/ite-it6263.c | 75 ++++++++++++++++++++---------
  1 file changed, 53 insertions(+), 22 deletions(-)

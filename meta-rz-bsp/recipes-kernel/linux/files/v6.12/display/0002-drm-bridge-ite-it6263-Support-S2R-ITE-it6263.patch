@@ -8,6 +8,8 @@ Adds PM suspend/resume callbacks.
 Signed-off-by: Nghia Vo <nghia.vo.zn@renesas.com>
 Signed-off-by: Quynh Nguyen <quynh.nguyen.xb@renesas.com>
 Signed-off-by: Hiep Pham <hiep.pham.zy@renesas.com>
+
+Upstream-Status: Inappropriate [only for RZ platform]
 ---
  drivers/gpu/drm/bridge/ite-it6263.c | 36 +++++++++++++++++++++++++++++
  1 file changed, 36 insertions(+)

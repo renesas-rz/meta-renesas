@@ -11,6 +11,8 @@ Add macro option to select LVDS multi channels support for RZ/G3E smarc:
 Signed-off-by: hienhuynh <hien.huynh.px@renesas.com>
 Signed-off-by: Nghia Vo <nghia.vo.zn@renesas.com>
 Signed-off-by: Hiep Pham <hiep.pham.zy@renesas.com>
+
+Upstream-Status: Inappropriate [board-specific]
 ---
  .../dts/renesas/renesas-smarc2-dual-lvds-hdmi.dtsi  | 13 +++++++++++++
  1 file changed, 13 insertions(+)
