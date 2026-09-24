@@ -8,8 +8,7 @@ PV = "2.10+git${SRCPV}"
 S = "${WORKDIR}/git"
 
 TFA_URI ?= "git://github.com/renesas-rz/rzg_trusted-firmware-a.git;protocol=https"
-TFA_REV ?= "181ce7f954bdb34cf913a22744074faed5a0f8df"
-TFA_REV:rzt2h-family = "e94828433edd49f9cddf06a6bf45a685b8f84343"
+TFA_REV ?= "26356f1dd8ca6d1b1b3aa5b92aba476ba970acfb"
 TFA_REV:rzg3l-family = "c06209f12ff5d3a94e674a7f46fd01ec76356928"
 TFA_REV:rzt2n-family = "a2024b4caaf1451bd40c88d123b4febc0b3b39a9"
 
