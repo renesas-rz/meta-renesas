@@ -1,0 +1,334 @@
+state.sndrzv2n {
+	control.1 {
+		iface MIXER
+		name 'Mic 1 Volume'
+		value 6
+		comment {
+			access 'read write'
+			type INTEGER
+			count 1
+			range '0 - 7'
+			dbmin -600
+			dbmax 3600
+			dbvalue.0 3000
+		}
+	}
+	control.2 {
+		iface MIXER
+		name 'Mic 2 Volume'
+		value 6
+		comment {
+			access 'read write'
+			type INTEGER
+			count 1
+			range '0 - 7'
+			dbmin -600
+			dbmax 3600
+			dbvalue.0 3000
+		}
+	}
+	control.4 {
+		iface MIXER
+		name 'Mixin PGA Volume'
+		value.0 6
+		value.1 6
+		comment {
+			access 'read write'
+			type INTEGER
+			count 2
+			range '0 - 15'
+			dbmin -450
+			dbmax 1800
+			dbvalue.0 450
+			dbvalue.1 450
+		}
+	}
+        control.5 {
+                iface MIXER
+                name 'ADC Volume'
+                value.0 127
+                value.1 127
+                comment {
+                        access 'read write'
+                        type INTEGER
+                        count 2
+                        range '0 - 127'
+                        dbmin -9999999
+                        dbmax 1125
+                        dbvalue.0 1125
+                        dbvalue.1 1125
+                }
+        }
+	control.7 {
+		iface MIXER
+		name 'Headphone Volume'
+		value.0 50
+		value.1 50
+		comment {
+			access 'read write'
+			type INTEGER
+			count 2
+			range '0 - 63'
+			dbmin -5700
+			dbmax 600
+			dbvalue.0 -700
+			dbvalue.1 -700
+		}
+	}
+	control.8 {
+		iface MIXER
+		name 'Lineout Volume'
+		value 50
+		comment {
+			access 'read write'
+			type INTEGER
+			count 1
+			range '0 - 63'
+			dbmin -4800
+			dbmax 1500
+			dbvalue.0 200
+		}
+	}
+        control.15 {
+                iface MIXER
+                name 'ADC HPF Switch'
+                value true
+                comment {
+                        access 'read write'
+                        type BOOLEAN
+                        count 1
+                }
+        }
+	control.23 {
+		iface MIXER
+		name 'Mic 1 Switch'
+		value true
+		comment {
+			access 'read write'
+			type BOOLEAN
+			count 1
+		}
+	}
+	control.24 {
+		iface MIXER
+		name 'Mic 2 Switch'
+		value true
+		comment {
+			access 'read write'
+			type BOOLEAN
+			count 1
+		}
+	}
+	control.25 {
+		iface MIXER
+		name 'Aux Switch'
+		value.0 true
+		value.1 true
+		comment {
+			access 'read write'
+			type BOOLEAN
+			count 2
+		}
+	}
+	control.26 {
+		iface MIXER
+		name 'Mixin PGA Switch'
+		value.0 true
+		value.1 true
+		comment {
+			access 'read write'
+			type BOOLEAN
+			count 2
+		}
+	}
+	control.27 {
+		iface MIXER
+		name 'ADC Switch'
+		value.0 true
+		value.1 true
+		comment {
+			access 'read write'
+			type BOOLEAN
+			count 2
+		}
+	}
+	control.28 {
+		iface MIXER
+		name 'Headphone Switch'
+		value.0 true
+		value.1 true
+		comment {
+			access 'read write'
+			type BOOLEAN
+			count 2
+		}
+	}
+	control.29 {
+		iface MIXER
+		name 'Lineout Switch'
+		value true
+		comment {
+			access 'read write'
+			type BOOLEAN
+			count 1
+		}
+	}
+	control.75 {
+		iface MIXER
+		name 'DVC Out Playback Volume'
+		value.0 1677721
+		value.1 1677721
+		comment {
+			access 'read write'
+			type INTEGER
+			count 2
+			range '0 - 8388607'
+		}
+	}
+	control.82 {
+		iface MIXER
+		name 'DVC In Capture Volume'
+		value.0 838861
+		value.1 838861
+		comment {
+			access 'read write'
+			type INTEGER
+			count 2
+			range '0 - 8388607'
+		}
+	}
+	control.91 {
+		iface MIXER
+		name 'Mic 1 Amp Source MUX'
+		value MIC_P
+		comment {
+			access 'read write'
+			type ENUMERATED
+			count 1
+			item.0 Differential
+			item.1 MIC_P
+			item.2 MIC_N
+		}
+	}
+	control.92 {
+		iface MIXER
+		name 'Mic 2 Amp Source MUX'
+		value MIC_P
+		comment {
+			access 'read write'
+			type ENUMERATED
+			count 1
+			item.0 Differential
+			item.1 MIC_P
+			item.2 MIC_N
+		}
+	}
+	control.93 {
+		iface MIXER
+		name 'Mixin Left Aux Left Switch'
+		value true
+		comment {
+			access 'read write'
+			type BOOLEAN
+			count 1
+		}
+	}
+	control.94 {
+		iface MIXER
+		name 'Mixin Left Mic 1 Switch'
+		value true
+		comment {
+			access 'read write'
+			type BOOLEAN
+			count 1
+		}
+	}
+	control.97 {
+		iface MIXER
+		name 'Mixin Right Aux Right Switch'
+		value true
+		comment {
+			access 'read write'
+			type BOOLEAN
+			count 1
+		}
+	}
+	control.98 {
+		iface MIXER
+		name 'Mixin Right Mic 2 Switch'
+		value true
+		comment {
+			access 'read write'
+			type BOOLEAN
+			count 1
+		}
+	}
+	control.103 {
+		iface MIXER
+		name 'DAC Left Source MUX'
+		value 'DAI Input Left'
+		comment {
+			access 'read write'
+			type ENUMERATED
+			count 1
+			item.0 'ADC Output Left'
+			item.1 'ADC Output Right'
+			item.2 'DAI Input Left'
+			item.3 'DAI Input Right'
+		}
+	}
+	control.104 {
+		iface MIXER
+		name 'DAC Right Source MUX'
+		value 'DAI Input Right'
+		comment {
+			access 'read write'
+			type ENUMERATED
+			count 1
+			item.0 'ADC Output Left'
+			item.1 'ADC Output Right'
+			item.2 'DAI Input Left'
+			item.3 'DAI Input Right'
+		}
+	}
+	control.106 {
+		iface MIXER
+		name 'Mixout Left Mixin Left Switch'
+		value false
+		comment {
+			access 'read write'
+			type BOOLEAN
+			count 1
+		}
+	}
+	control.108 {
+		iface MIXER
+		name 'Mixout Left DAC Left Switch'
+		value true
+		comment {
+			access 'read write'
+			type BOOLEAN
+			count 1
+		}
+	}
+	control.113 {
+		iface MIXER
+		name 'Mixout Right Mixin Right Switch'
+		value false
+		comment {
+			access 'read write'
+			type BOOLEAN
+			count 1
+		}
+	}
+	control.115 {
+		iface MIXER
+		name 'Mixout Right DAC Right Switch'
+		value true
+		comment {
+			access 'read write'
+			type BOOLEAN
+			count 1
+		}
+	}
+}
