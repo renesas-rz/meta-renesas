@@ -14,7 +14,7 @@ PR = "r0"
 
 VSPM_DRV_URL = "git://github.com/renesas-rz/vspm_drv"
 BRANCH = "main"
-SRCREV = "1c184a8dafb2a95df89ce6cdcb1218a99252db42"
+SRCREV = "7974fdf321749e133d5e6a8f1593627484b11902"
 
 SRC_URI = "${VSPM_DRV_URL};branch=${BRANCH};protocol=https"
 
