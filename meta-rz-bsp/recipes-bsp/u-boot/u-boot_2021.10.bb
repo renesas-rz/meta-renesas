@@ -3,14 +3,11 @@ require u-boot-renesas.inc
 COMPATIBLE_MACHINE = "(rzg2l-family|rzg2h-family)"
 
 UBOOT_URI = "git://github.com/renesas-rz/renesas-u-boot-cip.git;protocol=https"
-UBOOT_BRANCH:rzg2l-family = "v2021.10/rz"
-UBOOT_REV:rzg2l-family = "5141064c1552accaf69c6f509bf21b2063b9cff5"
+UBOOT_BRANCH ?= "v2021.10/rz"
+UBOOT_REV ?= "f47781d9257d51e77fb983e21c3b9dd8b115fdbd"
 
 UBOOT_BRANCH:rzv2h-evk = "v2021.10/rzv2h"
 UBOOT_REV:rzv2h-evk = "31d53b8f6fdc1d9055a8c226643f4ed61570e017"
-
-UBOOT_BRANCH:rzg2h-family = "v2021.10/rz"
-UBOOT_REV:rzg2h-family = "9bf02ad38dd332f9dd349d9b0fe8fa47ba7b8d5c"
 
 PV = "2021.10+git${SRCPV}"
 
