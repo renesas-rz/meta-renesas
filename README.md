@@ -27,25 +27,24 @@ This layer (compatible with Yocto Scarthgap) depends on the following specific r
 **poky:**
 - URL: `https://git.yoctoproject.org/poky`
 - Branch: `scarthgap`
-- Revision: `7e8674996b0164b07e56bc066d0fba790e627061`
-- (Tag: `scarthgap-5.0.14`)
-- Cherry-pick commit 80593d0ce1 e6cbef9080 e380eea705 bf7d623729 3bcac51eb2 fb693aab03
+- Revision: `bb98354685781296e3b3737e7762412100f359c2`
+- (Tag: `yocto-5.0.19`)
 
 **meta-arm:**
 - URL: `https://git.yoctoproject.org/meta-arm`
 - Branch: `scarthgap`
-- Revision: `8e0f8af90fefb03f08cd2228cde7a89902a6b37c`
-- (Tag: `yocto-5.0.2`)
+- Revision: `a81c19915b5b9e71ed394032e9a50fd06919e1cd`
+- (Tag: `yocto-5.0.3`)
 
 **meta-openembedded:**
 - URL: `https://github.com/openembedded/meta-openembedded.git`
 - Branch: `scarthgap`
-- Revision: `89a01c3d9ad1f8fce6aeb4dd0e694cfa28d42099`
+- Revision: `ef3df29f2cfca6a9513b51ebcdccf82b6c8a836f`
 
 **meta-virtualization (for Docker):**
 - URL: `https://git.yoctoproject.org/git/meta-virtualization`
 - Branch: `scarthgap`
-- Revision: `17ac21e7d7f6f40a87618b22278b63bcfa14dbf2`
+- Revision: `f851f730ec415d266bfe0c5941c228a63a896298`
 
 ## Build Instructions
 
@@ -78,6 +77,7 @@ Currently, Scarthgap can support 3 different versions is VLP v4.0.x, VLP v5.0.x 
 | VLP Version | Tag       | Target          |Notes           |
 | :---------- | :-------- | :---------      |:-------------- |
 | 5.0.0       | BSP-5.0.0 | RZ/T2H, RZ/N2H  |                |
+| 5.0.1       | BSP-5.0.1 | RZ/G2L,LC,UL, RZ/V2L, RZ/G3S, RZ/V2H, RZ/V2N, RZ/G3E, RZ/T2H, RZ/N2H  |                |
 
 **3. BSP Plus (kernel v6.12-cip):**
 | BSP Plus Version | Tag                | Target                                           |Notes           |
@@ -91,18 +91,17 @@ You can obtain the complete Yocto build environment from Renesas, or download th
     $ cd $WORK # Ensure you are in your working directory
     $ git clone https://git.yoctoproject.org/poky
     $ cd poky
-    $ git checkout 7e8674996b0164b07e56bc066d0fba790e627061
-    $ git cherry-pick 80593d0ce1 e6cbef9080 e380eea705 bf7d623729 3bcac51eb2 fb693aab03
+    $ git checkout bb98354685781296e3b3737e7762412100f359c2
     $ cd ..
     $
     $ git clone https://git.yoctoproject.org/meta-arm
     $ cd meta-arm
-    $ git checkout 8e0f8af90fefb03f08cd2228cde7a89902a6b37c
+    $ git checkout a81c19915b5b9e71ed394032e9a50fd06919e1cd
     $ cd ..
     $
     $ git clone https://github.com/openembedded/meta-openembedded.git
     $ cd meta-openembedded
-    $ git checkout 89a01c3d9ad1f8fce6aeb4dd0e694cfa28d42099
+    $ git checkout ef3df29f2cfca6a9513b51ebcdccf82b6c8a836f
     $ cd ..
     $
     $ git clone  https://github.com/renesas-rz/meta-renesas.git
@@ -112,7 +111,7 @@ You can obtain the complete Yocto build environment from Renesas, or download th
     $
     $ git clone  https://git.yoctoproject.org/git/meta-virtualization
     $ cd meta-virtualization
-    $ git checkout 17ac21e7d7f6f40a87618b22278b63bcfa14dbf2
+    $ git checkout f851f730ec415d266bfe0c5941c228a63a896298
     $ cd ..
 ```
 
