@@ -56,3 +56,8 @@ SRC_URI:remove:rzt2n-family = " \
 	file://v6.12/display/0001-drm-bridge-adv7511-Clear-HPD-IRQ-before-powering-on-.patch \
 	file://v6.12/display/0002-drm-bridge-ite-it6263-Support-S2R-ITE-it6263.patch \
 "
+# Remove these patches for RZ/G3L as these are already applied in the kernel source.
+SRC_URI:remove:rzg3l-family = " \
+	file://v6.12/display/0001-drm-bridge-adv7511-Clear-HPD-IRQ-before-powering-on-.patch \
+	file://v6.12/display/0002-drm-bridge-ite-it6263-Support-S2R-ITE-it6263.patch \
+"
