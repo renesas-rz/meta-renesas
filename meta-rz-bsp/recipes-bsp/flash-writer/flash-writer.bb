@@ -29,8 +29,9 @@ SRC_URI:rzg3s-family = " \
 "
 
 SRC_URI:rzt2h-family = " \
-	file://Flash_Programmer_SCIF_CR52_RZT2H_EVK.mot \
+	file://Flash_Programmer_CR52_RZT2H_EVK.mot \
 	file://HDR_NM \
+	file://USB_OPEN \
 "
 
 BRANCH:rzg2h-family ?= "master"
@@ -116,8 +117,9 @@ do_deploy:append:rzg3s-family() {
 
 do_deploy:append:rzt2h-family() {
 	# Copy Flash-writer binaries to deploy folder
-	install -m 0644  ${S}/Flash_Programmer_SCIF_CR52_RZT2H_EVK.mot ${DEPLOYDIR}
+	install -m 0644  ${S}/Flash_Programmer_CR52_RZT2H_EVK.mot ${DEPLOYDIR}
 	install -m 0644  ${S}/HDR_NM ${DEPLOYDIR}
+	install -m 0644	 ${S}/USB_OPEN ${DEPLOYDIR}
 }
 
 do_deploy:append:rzg2h-family() {
