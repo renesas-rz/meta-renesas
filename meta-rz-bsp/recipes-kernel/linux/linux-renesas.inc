@@ -1,3 +1,5 @@
+require linux-renesas-dtb.inc
+
 DEPENDS += "openssl-native util-linux-native"
 DEPENDS += "gmp-native libmpc-native"
 
