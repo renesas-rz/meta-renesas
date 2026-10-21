@@ -209,9 +209,17 @@ To use the 64-bit application development environment, source the environment sc
 ### Build configs
 
 It is possible to change some build configs by modifying your _local.conf_ file (usually $WORK/build/conf/local.conf):
-* **Realtime Linux:** To build with the PREEMPT_RT Linux kernel, add or modify the following line in _local.conf_:
+* **Realtime Linux:** To build with the PREEMPT_RT Linux kernel, ensure the following line is present and uncommented in _local.conf_:
+  For kernel v6.1:
   ```
   PREFERRED_PROVIDER_virtual/kernel = "linux-renesas-rt"
+  PREFERRED_VERSION_linux-renesas-rt = "6.1%"
+  ```
+
+  For kernel v6.12:
+  ```
+  PREFERRED_PROVIDER_virtual/kernel = "linux-renesas-rt"
+  PREFERRED_VERSION_linux-renesas-rt = "6.12%"
   ```
 
 * **Docker:** To include Docker support in your image, ensure the following line is present and uncommented in _local.conf_:
