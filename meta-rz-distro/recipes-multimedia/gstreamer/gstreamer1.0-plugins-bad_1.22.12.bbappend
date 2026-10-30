@@ -6,7 +6,7 @@ SRC_URI:append = " \
     git://github.com/renesas-rz/gst-plugins-bad.git;branch=RZ/1.22.12;protocol=https \
 "
 
-SRCREV = "012a085875d4ebcdad2def9bbb1c9e317b6720a9"
+SRCREV = "c8467e7b9d916db75709dc50720b73942408933c"
 
 S  = "${WORKDIR}/git"
 
