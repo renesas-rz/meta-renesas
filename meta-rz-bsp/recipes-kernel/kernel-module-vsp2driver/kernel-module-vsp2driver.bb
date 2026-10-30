@@ -15,7 +15,7 @@ PR = "r0"
 VSP2DRIVER_URL = " \
     git://github.com/renesas-rz/vsp2driver.git"
 BRANCH = "main"
-SRCREV = "3ff748bf738195ce8b07101bb5b58a9ce54a8234"
+SRCREV = "e7f331fb7120977e7ad579045b3b0df7eeff7ad2"
 
 SRC_URI = "${VSP2DRIVER_URL};branch=${BRANCH};protocol=https"
 
