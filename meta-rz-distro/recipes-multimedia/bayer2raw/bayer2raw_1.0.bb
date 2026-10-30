@@ -2,7 +2,7 @@ DESCRIPTION = "Bayer2Raw conversion Library"
 LICENSE = "GPL-2.0-only"
 LIC_FILES_CHKSUM = "file://GPL-COPYING;md5=9450224a11928f85794c948d3539a882"
 
-SRCREV = "006540d1400fd6c75abf5f56c172c57399795926"
+SRCREV = "db12d3b36a6f517118fffd7e072d553c6e47813f"
 
 SRC_URI = " \
     git://github.com/renesas-rz/bayer2raw.git;protocol=https;branch=main \
