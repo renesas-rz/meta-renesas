@@ -11,7 +11,7 @@ python __anonymous() {
 
 # default: non-RT
 KERNEL_BRANCH ?= "rz-6.12-cip14"
-KERNEL_REV ?= "523bca03bd6e057a940aeeefdf123592c2e8c751"
+KERNEL_REV ?= "5558e3218898bc595880d700466ad64b3aa7d026"
 KERNEL_BRANCH:rzg3l-family = "rz-6.12-cip8"
 KERNEL_REV:rzg3l-family = "e6c894b7436f14ba9ddda9e5807d3e19e9e2e803"
 KERNEL_BRANCH:rzt2n-family = "rz-6.12-cip15"
@@ -19,7 +19,7 @@ KERNEL_REV:rzt2n-family = "617935be8ed35f2dbc326caee452090054a85959"
 
 # RT override
 KERNEL_BRANCH:rt = "rz-6.12-cip14-rt"
-KERNEL_REV:rt = "e5176e8b26b86b76e22e8a0b48ccdd25d6f236e7"
+KERNEL_REV:rt = "cf41b93fd724d2d146399e97626cb9bd7b75c418"
 KERNEL_BRANCH:rzt2n-family:rt= "rz-6.12-cip15-rt"
 KERNEL_REV:rzt2n-family:rt= "d722b4bad37466d10670c154aec8c7c0bcfbe331"
 
