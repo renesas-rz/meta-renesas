@@ -21,6 +21,7 @@ BUILD_DIR .= "/${@'debug' if d.getVar("TFA_DEBUG") == '1' else 'release'}"
 EXTRA_OEMAKE:append:rzg2l-family = " FIP_ALIGN=16 ${ECC_FLAGS}"
 EXTRA_OEMAKE:append:rzg3e-family = " PLAT_SYSTEM_SUSPEND=1"
 EXTRA_OEMAKE:append:rzg3l-family = " PLAT_SYSTEM_SUSPEND=vbat"
+EXTRA_OEMAKE:append:rzt2h-family = " ${ECC_FLAGS}"
 
 PMIC_BUILD_DIR = "${S}/build_pmic"
 

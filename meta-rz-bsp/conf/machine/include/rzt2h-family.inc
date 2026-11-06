@@ -21,3 +21,6 @@ FIP_WIC_OFFSET = "--offset 768s"
 
 # Update default TUNE_FEATURES support for this SoCs
 TUNE_FEATURES = "aarch64 cortexa55"
+
+# ECC support
+ECC_FLAGS = "${@oe.utils.conditional("ECC_MODE", "ERR_DETECT_CORRECT", " PLAT_DDR_ECC=1 ", "",d)}"
