@@ -4,7 +4,7 @@ COMPATIBLE_MACHINE = "(rzg2l-family|rzg2h-family)"
 
 UBOOT_URI = "git://github.com/renesas-rz/renesas-u-boot-cip.git;protocol=https"
 UBOOT_BRANCH ?= "v2021.10/rz"
-UBOOT_REV ?= "f47781d9257d51e77fb983e21c3b9dd8b115fdbd"
+UBOOT_REV ?= "157a9bd5144bb8bc1ba011484c85733c87bb9a6d"
 
 UBOOT_BRANCH:rzv2h-evk = "v2021.10/rzv2h"
 UBOOT_REV:rzv2h-evk = "31d53b8f6fdc1d9055a8c226643f4ed61570e017"
