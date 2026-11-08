@@ -343,3 +343,12 @@ PREFERRED_VERSION_linux-libc-headers = "6.12"
 # Example of setting:
 #MACHINE_FEATURES:append = " ecc"
 #ECC_MODE = "Partial"
+
+# Configuration for ECC (Only support for RZ/G2L Series, RZ/V2L, RZ/T2H and RZ/N2H)
+#
+# ECC_MODE : choose one of below values then un-comment following line when support.
+#  - ENABLE : Setting enable ECC DDR only (excluding RZ/T2H and RZ/N2H)
+#  - ERR_DETECT : Setting enable ECC DDR and add error detection. (excluding RZ/T2H and RZ/N2H)
+#  - ERR_DETECT_CORRECT : Setting enable ECC DDR, add single bit error correction multibit detection.
+#
+#ECC_MODE = "ENABLE"
