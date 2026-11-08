@@ -3,7 +3,7 @@ require u-boot-renesas.inc
 COMPATIBLE_MACHINE = "(rzg2l-family|rzv2h-family|rzv2n-family|rzt2h-family|rzt2n-family|rzg3e-family|rzg3s-family|rzg3l-family)"
 
 UBOOT_URI = "git://github.com/renesas-rz/renesas-u-boot-cip.git;protocol=https;nobranch=1"
-UBOOT_REV ?= "aec1c31f98ffe9abd8a854637c17cfb423a24e43"
+UBOOT_REV ?= "013e59f7aebc067f1018ab51c53563ab2854366c"
 UBOOT_REV:rzg3l-family = "16e6324c9125c6c99e762214137c47d9d7b3ea7f"
 UBOOT_REV:rzt2n-family = "31c1863dae0ad16fb0adb847dbb193cdac3b545b"
 
