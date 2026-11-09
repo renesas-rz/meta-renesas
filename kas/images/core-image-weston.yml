@@ -15,5 +15,7 @@ local_conf_header:
         commercial_gstreamer1.0-plugins-ugly \
         commercial_mpeg2dec \
     "
+  packageconfig_gstreamer1.0_plugins_bad: |
+    PACKAGECONFIG:append:pn-gstreamer1.0-plugins-bad = " faac faad"
 
 target: core-image-weston
