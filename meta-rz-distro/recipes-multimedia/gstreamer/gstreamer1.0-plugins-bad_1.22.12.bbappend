@@ -14,5 +14,3 @@ DEPENDS += "bayer2raw virtual/libgles2 mmngr-user-module mmngrbuf-user-module"
 
 RDEPENDS:gstreamer1.0-plugins-bad-bayersink += "bayer2raw"
 RDEPENDS:gstreamer1.0-plugins-bad-bayerconvert += "bayer2raw"
-
-PACKAGECONFIG:append = "faac faad"

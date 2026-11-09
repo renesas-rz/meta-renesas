@@ -58,7 +58,7 @@ RDEPENDS:packagegroup-gstreamer1.0-plugins-debug = " \
     gstreamer1.0-meta-debug \
 "
 
-RDEPENDS:packagegroup-gstreamer1.0-plugins-bad = " \
+RRECOMMENDS:packagegroup-gstreamer1.0-plugins-bad = " \
     gstreamer1.0-plugins-bad-faac \
     gstreamer1.0-plugins-bad-faad \
 "

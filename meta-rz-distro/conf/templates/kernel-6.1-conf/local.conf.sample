@@ -284,6 +284,8 @@ LICENSE_FLAGS_ACCEPTED = " \
         commercial_gstreamer1.0-omx \
 "
 
+PACKAGECONFIG:append:pn-gstreamer1.0-plugins-bad = " faac faad"
+
 #
 # Memory Resident Bitbake
 #
