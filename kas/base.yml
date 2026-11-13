@@ -12,23 +12,23 @@ repos:
       meta-rz-bsp:
   poky:
     url: "https://git.yoctoproject.org/git/poky"
-    # scarthgap-5.0.14
-    commit: 7e8674996b0164b07e56bc066d0fba790e627061
+    # scarthgap-5.0.19
+    commit: bb98354685781296e3b3737e7762412100f359c2
     layers:
       meta:
       meta-poky:
       meta-yocto-bsp:
   meta-arm:
     url: https://git.yoctoproject.org/meta-arm
-    # yocto-5.0.2
-    commit: 8e0f8af90fefb03f08cd2228cde7a89902a6b37c
+    # yocto-5.0.3
+    commit: a81c19915b5b9e71ed394032e9a50fd06919e1cd
     layers:
       meta-arm-toolchain:
       meta-arm:
   meta-openembedded:
     url: https://git.openembedded.org/meta-openembedded
     # scarthgap HEAD
-    commit: 89a01c3d9ad1f8fce6aeb4dd0e694cfa28d42099
+    commit: ef3df29f2cfca6a9513b51ebcdccf82b6c8a836f
     layers:
       meta-oe:
 

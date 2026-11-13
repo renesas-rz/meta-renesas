@@ -5,7 +5,7 @@ repos:
   meta-virtualization:
     url: https://git.yoctoproject.org/meta-virtualization/
     # scarthgap
-    commit: 02f72c96bf9acd0bd3ae0463f482bce8feabe749
+    commit: f851f730ec415d266bfe0c5941c228a63a896298
   meta-openembedded:
     layers:
       meta-filesystems:
