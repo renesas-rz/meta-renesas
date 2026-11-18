@@ -1,0 +1,53 @@
+From ea9be40883eada55214fb18350e1c46e883f96d2 Mon Sep 17 00:00:00 2001
+From: Au Dang <au.dang.jx@renesas.com>
+Date: Wed, 18 Nov 2026 13:19:06 +0700
+Subject: [PATCH 2/2] board: rzg-common: do not relocate fdt when enable ECC
+
+When enable ECC full dual or full single modes, the memory and reversed
+memory node are changed by fdt tool. Relocate fdt can allocate dt to
+the reversed memory area that linux kernel can overwrite this area.
+So, disable relocation to avoid overwritten.
+
+Signed-off-by: Au Dang <au.dang.jx@renesas.com>
+---
+ board/renesas/rzg-common/detect-hw-cmd.c | 3 +++
+ include/configs/rcar-gen3-common.h       | 2 ++
+ 2 files changed, 5 insertions(+)
+
+diff --git a/board/renesas/rzg-common/detect-hw-cmd.c b/board/renesas/rzg-common/detect-hw-cmd.c
+index ef0c71d980..6bc56a4c1d 100644
+--- a/board/renesas/rzg-common/detect-hw-cmd.c
++++ b/board/renesas/rzg-common/detect-hw-cmd.c
+@@ -250,6 +250,9 @@ static int do_detect_hw(struct cmd_tbl *cmdtp, int flag,
+ 	if (ret)
+ 		return CMD_RET_FAILURE;
+ 
++	/* Set FDT relocation policy*/
++	env_set_hex("fdt_high", ~0UL);
++
+ 	printf("detect_hw: soc_id=%s board_rev=%s dtb_name=%s\n",
+ 		env_get("soc_id"),
+ 		env_get("board_rev"),
+diff --git a/include/configs/rcar-gen3-common.h b/include/configs/rcar-gen3-common.h
+index b86e87c18f..032b235d10 100644
+--- a/include/configs/rcar-gen3-common.h
++++ b/include/configs/rcar-gen3-common.h
+@@ -34,6 +34,7 @@
+ 
+ #if defined(CONFIG_TARGET_SILINUX_EK874)
+ #define CFG_EXTRA_ENV_SETTINGS	\
++	"fdt_high=ffffffffffffffff\0" \
+ 	"usb_pgood_delay=2000\0" \
+ 	"bootm_size=0x10000000\0" \
+ 	"prodsdbootargs=setenv bootargs rw rootwait earlycon root=/dev/mmcblk0p2 \0" \
+@@ -44,6 +45,7 @@
+ 	"bootcmd_check=if mmc dev 0; then run sdload; else run emmcload; fi \0"
+ #elif defined(CONFIG_TARGET_HIHOPE_RZG2)
+ #define CFG_EXTRA_ENV_SETTINGS	\
++	"fdt_high=ffffffffffffffff\0" \
+ 	"usb_pgood_delay=2000\0" \
+ 	"bootm_size=0x10000000\0" \
+ 	"prodsdbootargs=setenv bootargs rw rootwait earlycon root=/dev/mmcblk1p2 \0" \
+-- 
+2.43.0
+
