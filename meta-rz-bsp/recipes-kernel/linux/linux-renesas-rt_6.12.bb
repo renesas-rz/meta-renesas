@@ -11,6 +11,6 @@ KCONFIG_MODE ?= "alldefconfig"
 KERNEL_URL ?= "git://github.com/renesas-rz/rz_linux-cip.git"
 
 KERNEL_BRANCH ?= "rz-6.12-cip14-rt"
-KERNEL_REV ?= "ae1a45ba13dbf7af4ecb83599ab774791f2ab12d"
+KERNEL_REV ?= "5bacebfcbc2d286decbf542294afa4ee19311b65"
 KERNEL_BRANCH:rzt2n-family= "rz-6.12-cip15-rt"
 KERNEL_REV:rzt2n-family= "d722b4bad37466d10670c154aec8c7c0bcfbe331"
