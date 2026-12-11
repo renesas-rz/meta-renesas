@@ -3,7 +3,7 @@ LICENSE="BSD-3-Clause"
 
 LIC_FILES_CHKSUM ?= "file://${COMMON_LICENSE_DIR}/BSD-3-Clause;md5=550794465ba0ec5312d6919e203a55f9"
 
-PV:rzg2l-family = "1.08+git${SRCPV}"
+PV:rzg2l-family = "1.09+git${SRCPV}"
 PV:rzg3s-family = "0127"
 PV:rzg3l-family = "1.0"
 PV ?= "0.90"
@@ -14,7 +14,7 @@ FLASH_WRITER_URL ?= "git://github.com/renesas-rz/rzg2_flash_writer"
 
 BRANCH:rzg2l-family ?= "rz_g2l"
 SRC_URI:rzg2l-family = "${FLASH_WRITER_URL};protocol=https;branch=${BRANCH}"
-SRCREV:rzg2l-family = "43509f2b268b0ce86288cf3c37e668d64c5d5d12"
+SRCREV:rzg2l-family = "ec3a65bb649b626068346b9d7abde1bb95aef56a"
 
 SRC_URI:smarc-rzg3e = "file://Flash_Writer_SCIF_RZG3E_EVK_LPDDR4X.mot"
 SRC_URI:rzg3e-dev = "file://Flash_Writer_SCIF_RZG3E_DEV_LPDDR4X_0117.mot"
